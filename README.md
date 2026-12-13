@@ -12,6 +12,6 @@
 | 12 月 1–3 日 | 3,100 ÷ 31 | 3 | 300 元 |
 | **合計** | | **6** | **600 元** |
 
-在 [TDD 預算查詢練習](https://github.com/ChenZongYanLive/TDD) 裡，我用 **NUnit** 把這個例子寫成測試，再用 **NSubstitute** 提供固定的每月預算。這樣就能單獨檢查日期邊界，不需要先準備資料庫。
+在 [TDD 預算查詢練習](https://github.com/ZongyanDev/TDD) 裡，我用 **NUnit** 把這個例子寫成測試，再用 **NSubstitute** 提供固定的每月預算。這樣就能單獨檢查日期邊界，不需要先準備資料庫。
 
-[看測試案例](https://github.com/ChenZongYanLive/TDD/blob/main/TDD/TDD_Budget/UnitTest1.cs) · [看計算邏輯](https://github.com/ChenZongYanLive/TDD/blob/main/TDD/TDD_Budget/BudgetService.cs) · [在本機執行](https://github.com/ChenZongYanLive/TDD#執行測試)
+[看測試案例](https://github.com/ZongyanDev/TDD/blob/main/TDD/TDD_Budget/UnitTest1.cs) · [看計算邏輯](https://github.com/ZongyanDev/TDD/blob/main/TDD/TDD_Budget/BudgetService.cs) · [在本機執行](https://github.com/ZongyanDev/TDD#執行測試)
