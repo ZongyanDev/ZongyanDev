@@ -1,4 +1,10 @@
-[![ZongyanDev 的個人網站，白色大眼雞探頭看著筆電](assets/banner.jpg)](https://zongyandev.github.io/)
+<a href="https://zongyandev.github.io/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/banner.jpg">
+    <img src="assets/banner.jpg" width="100%" alt="ZongyanDev 的個人網站，白色大眼雞探頭看著筆電">
+  </picture>
+</a>
 
 ## 嗨，我是宗彥
 
@@ -6,7 +12,11 @@
 
 寫程式前，我習慣先找出最容易誤解的規則，用幾個例子釐清需求，再把它們寫成測試。重構時，這些測試幫我確認原本的行為有沒有改變。
 
-[我的個人網站 ↗](https://zongyandev.github.io/)
+[技術筆記](https://zongyandev.github.io/blog/)　·　[公開作品](https://zongyandev.github.io/projects/)　·　[開發工具](https://zongyandev.github.io/tools/)
+
+[![大眼小雞在星空下追星星，點圖到個人網站和牠玩](assets/chick-run.gif)](https://zongyandev.github.io/)
+
+在[我的網站](https://zongyandev.github.io/)點一下小雞，牠可以跟著你走，也可以在旁邊打個盹。
 
 ## 常用技術
 
@@ -17,3 +27,31 @@
 | <img src="assets/data.svg" width="20" alt=""> 資料庫 | PostgreSQL、MySQL |
 | <img src="assets/test.svg" width="20" alt=""> 測試 | TDD、NUnit、NSubstitute |
 | <img src="assets/tools.svg" width="20" alt=""> 自動化與版本控制 | Git、GitHub Actions、PowerShell |
+
+<!-- public:start -->
+
+## 最新筆記
+
+- 2026-12-13　[兩天的預算，為什麼少了 0.67 元？](https://zongyandev.github.io/blog/budget-refactor/)
+- 2026-12-13　[跨月查六天，為什麼程式只算五天？](https://zongyandev.github.io/blog/counting-days/)
+- 2026-12-13　[CI 亮綠燈，真的有跑到測試嗎？](https://zongyandev.github.io/blog/zero-tests/)
+
+[所有筆記 →](https://zongyandev.github.io/blog/)
+
+## 小雞的貢獻花園
+
+過去一年有 **2 天**留下貢獻紀錄。小雞會沿著日曆，依序吃掉亮起來的綠格。
+
+![依 GitHub 公開貢獻日曆製作的小雞動畫](assets/garden.svg)
+
+## 程式語言
+
+![按檔案位元組統計的語言占比，JavaScript 44.6%、CSS 28.3%、C# 12.5%、HTML 11.7%、PowerShell 2.8%](assets/languages.svg)
+
+依公開專案的程式碼位元組計算，排除個人首頁、Fork 和已封存的專案。
+
+## GitHub 成就
+
+[![Pull Shark](assets/award-pull-shark.svg)](https://github.com/ZongyanDev?achievement=pull-shark&tab=achievements)　[![YOLO](assets/award-yolo.svg)](https://github.com/ZongyanDev?achievement=yolo&tab=achievements)
+
+<!-- public:end -->

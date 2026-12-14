@@ -1,0 +1,94 @@
+const escape = value => value.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
+const round = n => +n.toFixed(3)
+const svg = (w,h,title,body) => `<svg xmlns="http://www.w3.org/2000/svg" width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" role="img">
+<title>${escape(title)}</title>
+${body}
+</svg>
+`
+
+export function chart(data) {
+  const colors = ['#61ead6','#ffc34b','#b4acff','#ff9488','#7bbdff','#e3ef99']
+  const height = 53 + Math.ceil(data.length / 3)*42
+  let x=24
+  const bars = data.map(({percent},i)=>{
+    const width=832*percent/100
+    const part=`<rect x="${round(x)}" y="22" width="${round(width)}" height="17" fill="${colors[i]}"/>`
+    x+=width
+    return part
+  })
+  const labels = data.map(({name,percent},i)=>`
+  <g transform="translate(${24+280*(i%3)} ${78+Math.floor(i/3)*42})">
+    <circle cx="7" cy="-7" r="7" fill="${colors[i]}"/>
+    <text x="23" fill="#fff8e8">${escape(name)}</text>
+    <text x="249" text-anchor="end" fill="${colors[i]}">${percent.toFixed(1)}%</text>
+  </g>`)
+  return svg(880,height,'Public repository language sizes',`<rect width="880" height="${height}" rx="18" fill="#102640"/>
+<clipPath id="track"><rect x="24" y="22" width="832" height="17" rx="8"/></clipPath>
+<g clip-path="url(#track)">${bars.join('\n')}</g>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="600">${labels.join('')}</g>`)
+}
+
+export function trophy(name,index) {
+  const color=['#ffd05b','#68ebd5','#dabfff'][index%3]
+  const w=Math.max(174,Math.ceil(name.length*10.9+76))
+  return svg(w,62,name,`<rect x="1" y="1" width="${w-2}" height="60" rx="16" fill="#102640" stroke="#296164" stroke-width="2"/>
+  <g transform="translate(11 12)" stroke="${color}" stroke-width="3" stroke-linejoin="round" fill="none">
+    <path d="M8 7H2Q3 18 13 18 M30 7H36Q35 18 25 18 M19 21V32 M10 34H28"/>
+    <path fill="${color}" d="M8 4H30Q29 23 19 23Q9 23 8 4Z"/>
+    <path stroke="none" fill="#102640" d="M19 6L21 11L26 12L21 14L19 19L17 14L12 12L17 11Z"/>
+  </g>
+  <text x="${(w+49)/2}" y="38" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="700" fill="#fff8e8">${escape(name)}</text>`)
+}
+
+const bird = `<g stroke="#321e29" stroke-width="2" stroke-linejoin="round">
+<path d="M-10 9L-17 15H-10 M7 10L10 15H17" fill="none" stroke="#ffc444" stroke-width="3"/>
+<path fill="#ff5256" d="M-9-9C-16-16-8-20-6-16C-7-25 3-24 2-16C9-23 14-15 6-10Z"/>
+<path fill="#fff9eb" d="M-13-4Q-24-7-17 3Q-18 14 0 14Q19 14 14-2C12-16-8-18-13-4Z"/>
+<path fill="#ffb536" d="M0 4Q4-1 8 4Q4 11 0 4Z"/>
+<g fill="white" stroke-width="1.2"><circle cx="-2" cy="-2" r="5.7"/><circle cx="9" cy="-2" r="5.7"/></g>
+<g fill="#321e29" stroke="none"><circle cx="0" cy="-2" r="3"/><circle cx="10" cy="-2" r="3"/></g>
+<path d="M-7 2Q-22-6-17 6Q-10 11-7 7" fill="#fff9eb"/>
+</g>`
+
+// Follow the public calendar in chronological order. Each visit consumes one lit day.
+export function garden(days) {
+  const first = new Date(days[0].date).getUTCDay()
+  const cols=Math.ceil((days.length+first)/7)
+  const pitch = Math.min(16, Math.floor(832/cols))
+  const margin = (880 - cols*pitch)/2
+  const points = days.map(({level},i)=>({
+    level, x:margin+pitch*(Math.floor((first+i)/7)+.5), y:34+((i+first)%7)*16
+  }))
+  const lit=points.filter(p=>p.level)
+  const steps=[{x:26,y:82},...lit,{x:854,y:82}]
+  let distance=0
+  for(let i=1;i<steps.length;i++){
+    const a=steps[i-1], b=steps[i]
+    distance += Math.hypot(b.x-a.x,b.y-a.y)+34
+    b.arrival=distance
+  }
+  const seconds = round(Math.max(9,distance/105))
+  const pct = p=>round(6+70*p.arrival/distance)
+  const move = p=>'transform:translate('+p.x+'px,'+p.y+'px)'
+  const route=steps.slice(1).map(p=>pct(p)+'%{'+move(p)+'}').join('')
+  const keyframes = lit.map((p,i)=>`
+#snack${i}{animation:snack${i} ${seconds}s linear infinite}
+@keyframes snack${i}{0%,${pct(p)}%{opacity:1}${round(pct(p)+.2)}%,87%{opacity:0}96%,100%{opacity:1}}`).join('')
+  const tiles = points.map(p=>`<rect x="${p.x-6}" y="${p.y-6}" width="12" height="12" rx="3"/>`).join('')
+  const palette = ['','#22795e','#30b979','#56e482','#a0ff8b']
+  const treats = lit.map((p,i)=>`<rect id="snack${i}" x="${p.x-6}" y="${p.y-6}" width="12" height="12" rx="3" fill="${palette[p.level]}"/>`).join('')
+  return svg(880,164,'Little chick • '+lit.length+' active days',`<style>
+#runner{transform:translate(26px,82px)}
+@media (prefers-reduced-motion:no-preference){
+#runner{animation:run ${seconds}s linear infinite}
+#bird{animation:hop .38s ease-in-out infinite}
+@keyframes hop{50%{transform:translateY(-4px) rotate(6deg)}}
+@keyframes run{0%,6%{${move(steps[0])};opacity:1}${route}78%{opacity:1}81%,82%{transform:translate(854px,82px);opacity:0}83%,92%{transform:translate(26px,82px);opacity:0}100%{transform:translate(26px,82px);opacity:1}}
+${keyframes}
+}
+</style>
+<rect width="880" height="164" rx="16" fill="#102640"/>
+<g fill="#254459">${tiles}</g>
+${treats}
+<g id="runner"><g id="bird">${bird}</g></g>`)
+}
