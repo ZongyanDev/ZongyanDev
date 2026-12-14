@@ -30,7 +30,7 @@ jobs:
         run: node scripts/sync.mjs
       - name: Publish changed files only
         run: |
-          git add -- README.md assets/garden.svg assets/languages.svg 'assets/award-*.svg'
+          git add -- README.md assets/garden.svg assets/garden-still.svg assets/languages.svg assets/languages-compact.svg 'assets/award-*.svg'
           git diff --cached --check
           if git diff --cached --quiet; then
             echo "Profile is up to date."

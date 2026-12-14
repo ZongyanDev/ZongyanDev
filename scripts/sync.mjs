@@ -44,6 +44,8 @@ const active=days.filter(d=>d.level).length
 const names=data.map(({name,percent})=>name+' '+percent.toFixed(1)+'%').join('、')
 const files = {
   'garden.svg': garden(days),
+  'garden-still.svg': garden(days,true),
+  'languages-compact.svg': chart(data,true),
   'languages.svg': chart(data)
 }
 const links = badges.map((name,i)=>{
@@ -59,9 +61,15 @@ const content=[
   '[所有筆記 →]('+site+'/blog/)',
   '## 小雞的貢獻花園',
   '過去一年有 **'+active+' 天**留下貢獻紀錄。小雞會沿著日曆，依序吃掉亮起來的綠格。',
-  '![依 GitHub 公開貢獻日曆製作的小雞動畫](assets/garden.svg)',
+  `<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/garden-still.svg">
+  <img src="assets/garden.svg" width="100%" alt="依 GitHub 公開貢獻日曆製作的小雞動畫">
+</picture>`,
   '## 程式語言',
-  '![按檔案位元組統計的語言占比，'+names+'](assets/languages.svg)',
+  `<picture>
+  <source media="(max-width: 640px)" srcset="assets/languages-compact.svg">
+  <img src="assets/languages.svg" width="100%" alt="按檔案位元組統計的語言占比，${names.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;')}">
+</picture>`,
   '依公開專案的程式碼位元組計算，排除個人首頁、Fork 和已封存的專案。',
   '## GitHub 成就',
   links.join('　')

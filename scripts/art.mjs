@@ -6,8 +6,20 @@ ${body}
 </svg>
 `
 
-export function chart(data) {
+export function chart(data, compact=false) {
   const colors = ['#61ead6','#ffc34b','#b4acff','#ff9488','#7bbdff','#e3ef99']
+  if (compact) {
+    const h=24+data.length*36
+    return svg(360,h,'Public repository language sizes',`<rect width="360" height="${h}" rx="12" fill="#102640"/>
+<g font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="600">
+${data.map(({name,percent},i)=>`<g transform="translate(14 ${36+i*36})">
+  <text fill="#fff8e8">${escape(name)}</text>
+  <rect x="121" y="-11" width="143" height="10" rx="5" fill="#254459"/>
+  <rect x="121" y="-11" width="${round(143*percent/100)}" height="10" rx="5" fill="${colors[i]}"/>
+  <text x="332" text-anchor="end" fill="${colors[i]}">${percent.toFixed(1)}%</text>
+</g>`).join('\n')}
+</g>`)
+  }
   const height = 53 + Math.ceil(data.length / 3)*42
   let x=24
   const bars = data.map(({percent},i)=>{
@@ -51,7 +63,7 @@ const bird = `<g stroke="#321e29" stroke-width="2" stroke-linejoin="round">
 </g>`
 
 // Follow the public calendar in chronological order. Each visit consumes one lit day.
-export function garden(days) {
+export function garden(days, still=false) {
   const first = new Date(days[0].date).getUTCDay()
   const cols=Math.ceil((days.length+first)/7)
   const pitch = Math.min(16, Math.floor(832/cols))
@@ -77,18 +89,16 @@ export function garden(days) {
   const tiles = points.map(p=>`<rect x="${p.x-6}" y="${p.y-6}" width="12" height="12" rx="3"/>`).join('')
   const palette = ['','#22795e','#30b979','#56e482','#a0ff8b']
   const treats = lit.map((p,i)=>`<rect id="snack${i}" x="${p.x-6}" y="${p.y-6}" width="12" height="12" rx="3" fill="${palette[p.level]}"/>`).join('')
-  return svg(880,164,'Little chick • '+lit.length+' active days',`<style>
-#runner{transform:translate(26px,82px)}
-@media (prefers-reduced-motion:no-preference){
+  const animation=still ? '' : `<style>
 #runner{animation:run ${seconds}s linear infinite}
 #bird{animation:hop .38s ease-in-out infinite}
 @keyframes hop{50%{transform:translateY(-4px) rotate(6deg)}}
 @keyframes run{0%,6%{${move(steps[0])};opacity:1}${route}78%{opacity:1}81%,82%{transform:translate(854px,82px);opacity:0}83%,92%{transform:translate(26px,82px);opacity:0}100%{transform:translate(26px,82px);opacity:1}}
 ${keyframes}
-}
-</style>
+</style>`
+  return svg(880,164,'Little chick • '+lit.length+' active days',`${animation}
 <rect width="880" height="164" rx="16" fill="#102640"/>
 <g fill="#254459">${tiles}</g>
 ${treats}
-<g id="runner"><g id="bird">${bird}</g></g>`)
+<g id="runner" transform="translate(26 82)"><g id="bird">${bird}</g></g>`)
 }

@@ -42,11 +42,17 @@
 
 過去一年有 **2 天**留下貢獻紀錄。小雞會沿著日曆，依序吃掉亮起來的綠格。
 
-![依 GitHub 公開貢獻日曆製作的小雞動畫](assets/garden.svg)
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/garden-still.svg">
+  <img src="assets/garden.svg" width="100%" alt="依 GitHub 公開貢獻日曆製作的小雞動畫">
+</picture>
 
 ## 程式語言
 
-![按檔案位元組統計的語言占比，JavaScript 44.6%、CSS 28.3%、C# 12.5%、HTML 11.7%、PowerShell 2.8%](assets/languages.svg)
+<picture>
+  <source media="(max-width: 640px)" srcset="assets/languages-compact.svg">
+  <img src="assets/languages.svg" width="100%" alt="按檔案位元組統計的語言占比，JavaScript 44.6%、CSS 28.3%、C# 12.5%、HTML 11.7%、PowerShell 2.8%">
+</picture>
 
 依公開專案的程式碼位元組計算，排除個人首頁、Fork 和已封存的專案。
 
