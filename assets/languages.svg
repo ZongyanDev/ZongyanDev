@@ -2,35 +2,35 @@
 <title>Public repository language sizes</title>
 <rect width="880" height="137" rx="18" fill="#102640"/>
 <clipPath id="track"><rect x="24" y="22" width="832" height="17" rx="8"/></clipPath>
-<g clip-path="url(#track)"><rect x="24" y="22" width="370.875" height="17" fill="#61ead6"/>
-<rect x="394.875" y="22" width="235.775" height="17" fill="#ffc34b"/>
-<rect x="630.65" y="22" width="104.027" height="17" fill="#b4acff"/>
-<rect x="734.677" y="22" width="97.67" height="17" fill="#ff9488"/>
-<rect x="832.347" y="22" width="23.653" height="17" fill="#7bbdff"/></g>
+<g clip-path="url(#track)"><rect x="24" y="22" width="436.702" height="17" fill="#61ead6"/>
+<rect x="460.702" y="22" width="218.741" height="17" fill="#ffc34b"/>
+<rect x="679.443" y="22" width="80.483" height="17" fill="#b4acff"/>
+<rect x="759.925" y="22" width="77.775" height="17" fill="#ff9488"/>
+<rect x="837.701" y="22" width="18.299" height="17" fill="#7bbdff"/></g>
 <g font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="600">
   <g transform="translate(24 78)">
     <circle cx="7" cy="-7" r="7" fill="#61ead6"/>
     <text x="23" fill="#fff8e8">JavaScript</text>
-    <text x="249" text-anchor="end" fill="#61ead6">44.6%</text>
+    <text x="249" text-anchor="end" fill="#61ead6">52.5%</text>
   </g>
   <g transform="translate(304 78)">
     <circle cx="7" cy="-7" r="7" fill="#ffc34b"/>
     <text x="23" fill="#fff8e8">CSS</text>
-    <text x="249" text-anchor="end" fill="#ffc34b">28.3%</text>
+    <text x="249" text-anchor="end" fill="#ffc34b">26.3%</text>
   </g>
   <g transform="translate(584 78)">
     <circle cx="7" cy="-7" r="7" fill="#b4acff"/>
     <text x="23" fill="#fff8e8">C#</text>
-    <text x="249" text-anchor="end" fill="#b4acff">12.5%</text>
+    <text x="249" text-anchor="end" fill="#b4acff">9.7%</text>
   </g>
   <g transform="translate(24 120)">
     <circle cx="7" cy="-7" r="7" fill="#ff9488"/>
     <text x="23" fill="#fff8e8">HTML</text>
-    <text x="249" text-anchor="end" fill="#ff9488">11.7%</text>
+    <text x="249" text-anchor="end" fill="#ff9488">9.3%</text>
   </g>
   <g transform="translate(304 120)">
     <circle cx="7" cy="-7" r="7" fill="#7bbdff"/>
     <text x="23" fill="#fff8e8">PowerShell</text>
-    <text x="249" text-anchor="end" fill="#7bbdff">2.8%</text>
+    <text x="249" text-anchor="end" fill="#7bbdff">2.2%</text>
   </g></g>
 </svg>

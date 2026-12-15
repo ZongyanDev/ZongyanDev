@@ -5,32 +5,32 @@
 <g transform="translate(14 36)">
   <text fill="#fff8e8">JavaScript</text>
   <rect x="121" y="-11" width="143" height="10" rx="5" fill="#254459"/>
-  <rect x="121" y="-11" width="63.744" height="10" rx="5" fill="#61ead6"/>
-  <text x="332" text-anchor="end" fill="#61ead6">44.6%</text>
+  <rect x="121" y="-11" width="75.058" height="10" rx="5" fill="#61ead6"/>
+  <text x="332" text-anchor="end" fill="#61ead6">52.5%</text>
 </g>
 <g transform="translate(14 72)">
   <text fill="#fff8e8">CSS</text>
   <rect x="121" y="-11" width="143" height="10" rx="5" fill="#254459"/>
-  <rect x="121" y="-11" width="40.524" height="10" rx="5" fill="#ffc34b"/>
-  <text x="332" text-anchor="end" fill="#ffc34b">28.3%</text>
+  <rect x="121" y="-11" width="37.596" height="10" rx="5" fill="#ffc34b"/>
+  <text x="332" text-anchor="end" fill="#ffc34b">26.3%</text>
 </g>
 <g transform="translate(14 108)">
   <text fill="#fff8e8">C#</text>
   <rect x="121" y="-11" width="143" height="10" rx="5" fill="#254459"/>
-  <rect x="121" y="-11" width="17.88" height="10" rx="5" fill="#b4acff"/>
-  <text x="332" text-anchor="end" fill="#b4acff">12.5%</text>
+  <rect x="121" y="-11" width="13.833" height="10" rx="5" fill="#b4acff"/>
+  <text x="332" text-anchor="end" fill="#b4acff">9.7%</text>
 </g>
 <g transform="translate(14 144)">
   <text fill="#fff8e8">HTML</text>
   <rect x="121" y="-11" width="143" height="10" rx="5" fill="#254459"/>
-  <rect x="121" y="-11" width="16.787" height="10" rx="5" fill="#ff9488"/>
-  <text x="332" text-anchor="end" fill="#ff9488">11.7%</text>
+  <rect x="121" y="-11" width="13.368" height="10" rx="5" fill="#ff9488"/>
+  <text x="332" text-anchor="end" fill="#ff9488">9.3%</text>
 </g>
 <g transform="translate(14 180)">
   <text fill="#fff8e8">PowerShell</text>
   <rect x="121" y="-11" width="143" height="10" rx="5" fill="#254459"/>
-  <rect x="121" y="-11" width="4.065" height="10" rx="5" fill="#7bbdff"/>
-  <text x="332" text-anchor="end" fill="#7bbdff">2.8%</text>
+  <rect x="121" y="-11" width="3.145" height="10" rx="5" fill="#7bbdff"/>
+  <text x="332" text-anchor="end" fill="#7bbdff">2.2%</text>
 </g>
 </g>
 </svg>

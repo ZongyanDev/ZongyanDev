@@ -51,7 +51,7 @@
 
 <picture>
   <source media="(max-width: 640px)" srcset="assets/languages-compact.svg">
-  <img src="assets/languages.svg" width="100%" alt="按檔案位元組統計的語言占比，JavaScript 44.6%、CSS 28.3%、C# 12.5%、HTML 11.7%、PowerShell 2.8%">
+  <img src="assets/languages.svg" width="100%" alt="按檔案位元組統計的語言占比，JavaScript 52.5%、CSS 26.3%、C# 9.7%、HTML 9.3%、PowerShell 2.2%">
 </picture>
 
 依公開專案的程式碼位元組計算，排除個人首頁、Fork 和已封存的專案。
