@@ -58,6 +58,6 @@
 
 ## GitHub 成就
 
-[![Pull Shark](assets/award-pull-shark.svg)](https://github.com/ZongyanDev?achievement=pull-shark&tab=achievements)　[![YOLO](assets/award-yolo.svg)](https://github.com/ZongyanDev?achievement=yolo&tab=achievements)
+[![Pair Extraordinaire](assets/award-pair-extraordinaire.svg)](https://github.com/ZongyanDev?achievement=pair-extraordinaire&tab=achievements)　[![Pull Shark](assets/award-pull-shark.svg)](https://github.com/ZongyanDev?achievement=pull-shark&tab=achievements)　[![YOLO](assets/award-yolo.svg)](https://github.com/ZongyanDev?achievement=yolo&tab=achievements)
 
 <!-- public:end -->
