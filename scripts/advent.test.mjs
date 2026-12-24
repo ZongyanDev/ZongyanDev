@@ -40,6 +40,24 @@ test('three boxes rotate once per day and exactly one sound sequence hatches the
   assert.equal(positions.size,3)
 })
 
+test('every shift and gift variation keeps the illustrated story free of programming jokes',()=>{
+  for (let d=20; d<=28; d++) for (const h of [6,12,17,21]) {
+    const md=refreshAdventure(raw,date(d,h))
+    const story=md.slice(md.indexOf('<!-- gifts:start -->'),md.indexOf('<!-- song:end -->'))
+    const words=story.replace(/<[^>]*>/g,' ')+' '+[...story.matchAll(/alt="([^"]*)"/g)].map(m=>m[1]).join(' ')
+    assert.doesNotMatch(words,/\bbug\b|star\.visible|工程師|寫程式|測試|重現步驟|限定功能|開機|下班|值班/i)
+    assert.match(story,/迷路的小瓢蟲/)
+    assert.match(story,/\(#雪地裡的蛋\)/)
+    assert.match(story,/^## 雪地裡的蛋$/m)
+    const scenes=[...story.matchAll(/<img src="assets\/advent\/ending-([a-z]+)\.webp"[^>]+alt="[^"]+"/g)].map(m=>m[1])
+    const expected=['cocoa','forest','sled','scarf']
+    if(d===25) expected.push('stars')
+    assert.deepEqual(scenes,expected)
+    assert.doesNotMatch(story,/<code>/)
+    for(const [,path] of story.matchAll(/(?:src|srcset)="(assets\/advent\/[^"]+)"/g)) assert.ok(existsSync(path),path)
+  }
+})
+
 test('the public feed and the adventure can be refreshed independently',()=>{
   const now=date(24)
   const next=refreshAdventure(raw,now)

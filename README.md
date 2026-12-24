@@ -18,41 +18,116 @@
 
 <!-- gifts:start -->
 
-## 🎁 聖誕樹頂的星星去哪了？
+## 🎄 小雞與消失的聖誕星
 
-<img src="assets/advent/dusk.webp" width="58" align="middle" alt="">　小雞掛好了燈串，卻找不到樹頂的星星。
+<img src="assets/advent/hatch.webp" width="58" align="middle" alt="">　聖誕快樂！送你一顆聖誕星。
 
-挑一盒拆開，帶著禮物去找[雪地裡的蛋](#雪地裡的蛋)。想找隱藏結局？記住紅、綠、金三盒的聲音。
+平安夜，雪花輕輕落在小雞的紅圍巾上。牠抬頭一看，「咦？樹頂的星星呢？」
+
+樹下多了三份禮物，還有一串小腳印。**挑一盒拆開**，跟著腳印去找[雪地裡的蛋](#雪地裡的蛋)吧！
 
 <table>
 <tr>
 <td align="center" valign="top" width="33%">
 <details>
 <summary><b>拆紅盒</b><br><picture><img src="assets/advent/red.webp" width="100%" alt="紅色禮物盒"></picture></summary>
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/cocoa.webp"><img src="assets/advent/cocoa.svg" width="100%" alt="小雞送你熱可可"></picture><br>
-<b>熱可可</b><br>多一顆棉花糖，留給還沒孵出來的朋友。<br><kbd>叮</kbd>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/bug.webp"><img src="assets/advent/bug.svg" width="100%" alt="迷路的小瓢蟲停在小雞的翅膀上"></picture><br>
+<b>小瓢蟲</b><br>小瓢蟲探出頭。「我看見星星掉進森林了！」<br><kbd>咚</kbd>
 </details>
 </td>
 <td align="center" valign="top" width="33%">
 <details>
 <summary><b>拆綠盒</b><br><picture><img src="assets/advent/green.webp" width="100%" alt="綠色禮物盒"></picture></summary>
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/bug.webp"><img src="assets/advent/bug.svg" width="100%" alt="小雞送你一隻 Bug"></picture><br>
-<b>一隻 Bug</b><br>抓到了！牠說自己是聖誕限定功能。<br><kbd>咚</kbd>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/crown.webp"><img src="assets/advent/crown.svg" width="100%" alt="戴著金皇冠的小雞披上紅斗篷"></picture><br>
+<b>金皇冠</b><br>皇冠滑下來遮住了眼睛。「嘿嘿，牽我一下好嗎？」<br><kbd>啾</kbd>
 </details>
 </td>
 <td align="center" valign="top" width="33%">
 <details>
 <summary><b>拆金盒</b><br><picture><img src="assets/advent/gold.webp" width="100%" alt="金色禮物盒"></picture></summary>
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/crown.webp"><img src="assets/advent/crown.svg" width="100%" alt="小雞送你金皇冠"></picture><br>
-<b>金皇冠</b><br>王國的第一道命令，今晚準時下班。<br><kbd>啾</kbd>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/cocoa.webp"><img src="assets/advent/cocoa.svg" width="100%" alt="小雞捧著加了棉花糖的熱可可"></picture><br>
+<b>熱可可</b><br>「多放了兩顆棉花糖，想跟你一起喝呀！」<br><kbd>叮</kbd>
 </details>
 </td>
 </tr>
 </table>
 
-<sub>禮物每天換位置，三盒都能拆。小雞按台灣時間輪班。</sub>
+<sub>三盒都能拆，禮物每天會偷偷換位置。記住紅、綠、金三盒的聲音，就能找到隱藏結局。</sub>
+
+⭐ **12 月 25 日限定**　帶上聖誕星，試著把它貼在蛋殼上。
 
 <!-- gifts:end -->
+
+## 雪地裡的蛋
+
+<details>
+<summary><strong>🥚 叩、叩、叩。靠近一點，聽聽看……</strong></summary>
+<p align="center"><img src="assets/advent/egg.webp" width="146" alt="樹下的雪窩裡有一顆畫滿金星的蛋"></p>
+<p>腳印在松樹下停了。雪窩裡有顆圓滾滾的蛋，每敲一下，就透出一點金光。</p>
+<p>「裡面好像有誰在敲門耶！」小雞蹲了下來。你想把哪份禮物拿給牠？</p>
+<details>
+<summary>☕ 分一杯熱可可給牠</summary>
+<p><b>兩個杯子，一條毯子</b></p>
+<p>小雞把熱可可分成兩杯。杯子輕輕一碰，蛋裡也跟著「叮」了一聲。</p>
+<p>一對小鹿角頂開了蛋殼，角尖上還掛著那顆聖誕星！</p>
+<p align="center"><img src="assets/advent/ending-cocoa.webp" width="540" alt="小雞和鹿角小雞窩在同一條格子毯裡，各捧著一杯加了棉花糖的熱可可"></p>
+<p>掛好星星，兩隻小雞鑽進同一條格子毯裡。</p>
+<p>「你怎麼知道我會來？」<br>「我不知道呀。可是我一直都帶著兩個杯子。」</p>
+</details>
+<details>
+<summary>🐞 請小瓢蟲跟牠打聲招呼</summary>
+<p><b>剛好趕上聖誕晚會</b></p>
+<p>小瓢蟲趴在蛋殼上，小小聲地問：「你也迷路了嗎？」</p>
+<p>「沒有呀，我在等你！」一隻長著小鹿角的小雞探出頭來。「我們說好要一起掛星星的呀。」</p>
+<p align="center"><img src="assets/advent/ending-forest.webp" width="540" alt="小瓢蟲、兩隻小雞、小兔子和松鼠圍著亮起星星的聖誕樹歡呼"></p>
+<p>兔子抱住樹幹，松鼠沿著樹枝往上爬。小瓢蟲扶著星星的尖角，輕輕一推，樹頂就亮了。</p>
+<p>「回家的路還記得嗎？」小雞問。<br>小瓢蟲點點頭。「記得了。有你們的那棵樹就是了！」</p>
+</details>
+<details>
+<summary>👑 戴上金皇冠，聽聽蛋裡的悄悄話</summary>
+<p><b>國王的第一趟雪橇</b></p>
+<p>小雞剛戴好皇冠，就聽見一個怯生生的聲音。<br>「請問，國王的雪橇還有位子嗎？」</p>
+<p>小雞把屁股往前挪了一點。「有呀，剛好一個！」<br>喀啦！一隻長著小鹿角的小雞鑽出蛋殼，抱著聖誕星跳上了雪橇。</p>
+<p align="center"><img src="assets/advent/ending-sled.webp" width="540" alt="戴金皇冠的小雞和剛破殼的鹿角小雞坐著木雪橇，笑著滑下雪坡"></p>
+<p>咻——兩隻小雞滑過雪坡，把星星送回了山腳下的聖誕樹。</p>
+<p>「國王陛下，我還有一個小小的願望……」<br>「再滑一次？」<br>「嗯！」</p>
+</details>
+
+<!-- song:start -->
+
+<details>
+<summary>🎶 把三個盒子的聲音唱給牠聽</summary>
+<p>照著紅、綠、金的順序，輕輕哼一遍。蛋裡的朋友會接著唱嗎？</p>
+<details>
+<summary>唱「咚啾叮」</summary>
+<p><b>隱藏結局・原來你就是我的聖誕禮物</b></p>
+<p>最後一個音剛落下，蛋裡就傳來小小的和聲。<br>喀啦！一隻長著小鹿角的小雞探出頭，懷裡抱著那顆消失的聖誕星。</p>
+<p>「對不起……蛋裡好黑，我借它當了一下小夜燈。」</p>
+<p align="center"><img src="assets/advent/ending-scarf.webp" width="540" alt="小雞把紅圍巾分給剛破殼的鹿角小雞，兩隻小翅膀一起捧著聖誕星"></p>
+<p>小雞把紅圍巾繞到牠的脖子上，輕輕拉近了一點。<br>「我房間也有一盞小夜燈。要不要一起回家？」</p>
+<p>那天晚上，星星回到了樹頂。小雞像往常一樣，對著天花板說了聲「晚安」。<br>這一回，枕頭旁邊也傳來一聲輕輕的「晚安」。</p>
+</details>
+<details>
+<summary>唱「叮咚啾」</summary>
+<p>蛋跟著搖了兩下，裡面傳來一聲小小的「咦？」小雞湊到你耳邊說：「先聽紅盒，再聽綠盒，最後是金盒喔。」</p>
+</details>
+<details>
+<summary>唱「啾叮咚」</summary>
+<p>蛋跟著搖了兩下，裡面傳來一聲小小的「咦？」小雞湊到你耳邊說：「先聽紅盒，再聽綠盒，最後是金盒喔。」</p>
+</details>
+</details>
+<details>
+<summary>⭐ 把聖誕星輕輕貼在蛋殼上</summary>
+<p><b>聖誕節限定・一整片星空</b></p>
+<p>「可以許個願嗎？」一對小鹿角從蛋殼裡冒了出來。<br>「我希望，今晚每個走夜路的人，都有一顆星星陪他回家。」</p>
+<p align="center"><img src="assets/advent/ending-stars.webp" width="540" alt="兩隻小雞仰望從蛋殼裡飛出的金色星河，山下的小村莊亮著燈"></p>
+<p>噗！一顆、兩顆、三顆……星星從蛋殼裡飛出來，繞過樹梢，灑滿了整片天空。</p>
+<p>小雞拉拉你的袖子。「看，那顆一直跟著你走的，就是你的喔！」</p>
+</details>
+
+<!-- song:end -->
+
+</details>
 
 ## 常用技術
 
@@ -99,53 +174,6 @@
 [![Pair Extraordinaire](assets/award-pair-extraordinaire.svg)](https://github.com/ZongyanDev?achievement=pair-extraordinaire&tab=achievements)　[![Pull Shark](assets/award-pull-shark.svg)](https://github.com/ZongyanDev?achievement=pull-shark&tab=achievements)　[![YOLO](assets/award-yolo.svg)](https://github.com/ZongyanDev?achievement=yolo&tab=achievements)
 
 <!-- public:end -->
-
-## 雪地裡的蛋
-
-<details>
-<summary><strong>🥚 別碰！這顆蛋剛剛叫了一聲。</strong></summary>
-<p align="center"><img src="assets/advent/egg.webp" width="146" alt="雪窩裡有一顆畫滿金星的蛋"></p>
-<p>蛋殼透出一點金光。你從盒子裡帶來了什麼？</p>
-<details>
-<summary>☕ 把熱可可放在蛋旁邊</summary>
-<p><b>暖呼呼結局・兩人份的宵夜</b></p>
-<p>一隻小雞從裂縫探出頭，叼走最後一顆棉花糖。牠打了個嗝，一顆小星星從嘴裡飛回樹頂。</p>
-</details>
-<details>
-<summary>🐞 請 Bug 幫忙檢查蛋殼</summary>
-<p><b>工程師結局・最後一個測試</b></p>
-<p>瓢蟲指著蛋上的開關。你把 <code>star.visible</code> 改成 <code>true</code>，樹頂亮了。蛋裡傳出一句「這次有補測試嗎？」</p>
-</details>
-<details>
-<summary>👑 幫蛋戴上金皇冠</summary>
-<p><b>皇家結局・最小的國王</b></p>
-<p>一隻金色小雞頂著皇冠破殼而出。牠把王冠上最亮的星星送給聖誕樹，又把你封為皇家鏟雪官。</p>
-</details>
-<details>
-<summary>🎶 我拆完三盒了，試著哼出暗號</summary>
-<p>把紅、綠、金盒子裡的聲音依序串起來。蛋裡的朋友會接著唱嗎？</p>
-
-<!-- song:start -->
-
-<details>
-<summary>唱「咚啾叮」</summary>
-<p>蛋殼敲了兩下，又安靜了。把三個盒子從紅到金再讀一次吧。</p>
-</details>
-<details>
-<summary>唱「叮咚啾」</summary>
-<p align="center"><img src="assets/advent/hatch.webp" alt="從金星蛋殼裡探出頭的麋鹿小雞" width="184"></p>
-<p><b>隱藏結局・第一趟雪橇</b></p>
-<p>喀啦！一對小鹿角頂破蛋殼。原來星星一直躲在裡面，替小雞照夜燈。你們搭上雪橇，把它送回樹頂。今晚，整座森林都看得到那盞燈。</p>
-</details>
-<details>
-<summary>唱「啾叮咚」</summary>
-<p>蛋殼敲了兩下，又安靜了。把三個盒子從紅到金再讀一次吧。</p>
-</details>
-
-<!-- song:end -->
-
-</details>
-</details>
 
 <a href="https://zongyandev.github.io/">
   <picture>
