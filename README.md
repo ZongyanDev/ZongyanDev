@@ -14,8 +14,6 @@
 
 我用 **C# 和 .NET** 開發後端服務，也用 **TypeScript 和 JavaScript** 製作前端介面。
 
-寫程式前，我習慣先找出最容易誤解的規則，用幾個例子釐清需求，再把它們寫成測試。重構時，這些測試幫我確認原本的行為有沒有改變。
-
 [技術筆記](https://zongyandev.github.io/blog/)　·　[公開作品](https://zongyandev.github.io/projects/)　·　[開發工具](https://zongyandev.github.io/tools/)
 
 <!-- gifts:start -->
