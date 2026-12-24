@@ -54,8 +54,10 @@ export function trophy(name,index) {
 
 const bird = `<g stroke="#321e29" stroke-width="2" stroke-linejoin="round">
 <path d="M-10 9L-17 15H-10 M7 10L10 15H17" fill="none" stroke="#ffc444" stroke-width="3"/>
-<path fill="#ff5256" d="M-9-9C-16-16-8-20-6-16C-7-25 3-24 2-16C9-23 14-15 6-10Z"/>
 <path fill="#fff9eb" d="M-13-4Q-24-7-17 3Q-18 14 0 14Q19 14 14-2C12-16-8-18-13-4Z"/>
+<path fill="#e73142" d="M-20-13Q-17-23-7-23Q3-24 10-13L-12-10L-12-16Z"/>
+<path fill="#fff9eb" d="M-12-13Q-10-18-5-16Q-1-19 3-16Q8-17 11-14Q16-12 12-8Q8-7 5-10Q1-8-3-10Q-6-8-9-9Q-16-7-12-13Z"/>
+<circle cx="-19" cy="-12" r="3.7" fill="#fff9eb"/>
 <path fill="#ffb536" d="M0 4Q4-1 8 4Q4 11 0 4Z"/>
 <g fill="white" stroke-width="1.2"><circle cx="-2" cy="-2" r="5.7"/><circle cx="9" cy="-2" r="5.7"/></g>
 <g fill="#321e29" stroke="none"><circle cx="0" cy="-2" r="3"/><circle cx="10" cy="-2" r="3"/></g>
@@ -97,8 +99,10 @@ export function garden(days, still=false) {
 ${keyframes}
 </style>`
   return svg(880,164,'Little chick • '+lit.length+' active days',`${animation}
-<rect width="880" height="164" rx="16" fill="#102640"/>
-<g fill="#254459">${tiles}</g>
+<rect width="880" height="164" rx="16" fill="#0b3839"/>
+<path d="M0 142Q66 156 158 148T334 150T569 147T880 143V148Q880 164 864 164H16Q0 164 0 148Z" fill="#d7f2ef"/>
+<path d="M1 153Q125 164 227 153T493 155T879 151Q877 164 864 164H16Q3 164 1 153Z" fill="#fff9eb"/>
+<g fill="#245251">${tiles}</g>
 ${treats}
 <g id="runner" transform="translate(26 82)"><g id="bird">${bird}</g></g>`)
 }

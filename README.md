@@ -1,12 +1,14 @@
 <a href="https://zongyandev.github.io/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-night.jpg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner.jpg">
-    <img src="assets/banner.jpg" width="100%" alt="ZongyanDev 的個人網站，白色大眼雞探頭看著筆電">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/christmas-night.jpg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/christmas-day.jpg">
+    <img src="assets/christmas-day.jpg" width="100%" alt="ZongyanDev 的個人網站，戴聖誕帽的大眼小雞從筆電後探出頭，身後是下雪的村莊">
   </picture>
 </a>
 
-## 嗨，我是宗彥
+## 嗨，我是宗彥 🎄
+
+聖誕快樂！願你在熱可可放涼前，看到最後一個測試轉綠。
 
 我用 **C# 和 .NET** 開發後端服務，也用 **TypeScript 和 JavaScript** 製作前端介面。
 
@@ -14,9 +16,14 @@
 
 [技術筆記](https://zongyandev.github.io/blog/)　·　[公開作品](https://zongyandev.github.io/projects/)　·　[開發工具](https://zongyandev.github.io/tools/)
 
-[![大眼小雞在星空下追星星，點圖到個人網站和牠玩](assets/chick-run.gif)](https://zongyandev.github.io/)
+<a href="https://zongyandev.github.io/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/christmas-still.svg">
+    <img src="assets/christmas-run.svg" width="100%" alt="戴聖誕帽的小雞在雪地追星星，點圖到個人網站和牠玩">
+  </picture>
+</a>
 
-在[我的網站](https://zongyandev.github.io/)點一下小雞，牠可以跟著你走，也可以在旁邊打個盹。
+到[我的網站](https://zongyandev.github.io/)點一下戴聖誕帽的小雞，讓牠跟著你走，或在雪地裡打個盹。
 
 ## 常用技術
 

@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="880" height="156" viewBox="0 0 880 156" role="img">
+  <title>聖誕小雞在雪地裡追星星</title>
+  <style>
+    @media (prefers-reduced-motion:no-preference) {
+      #race { animation:dash 11s linear -5.4s infinite }
+      #chick { animation:hop .48s ease-in-out infinite }
+      #prize { animation:float 1.44s ease-in-out infinite }
+      .snow { animation:fall 9s linear infinite }
+      .slow { animation-duration:16s }
+      .shine { animation:glimmer 2.2s ease-in-out infinite }
+    }
+    @keyframes dash {
+      0% { transform:translateX(-160px) }
+      40% { transform:translateX(320px) }
+      48%,53% { transform:translateX(385px) }
+      100% { transform:translateX(942px) }
+    }
+    @keyframes hop {
+      0%,100% { transform:translateY(0) rotate(-3deg) }
+      46% { transform:translateY(-9px) rotate(5deg) }
+    }
+    @keyframes float { 50% { transform:translateY(-12px) rotate(12deg) } }
+    @keyframes fall { 50% { transform:translate(14px,78px) } to { transform:translate(0,156px) } }
+    @keyframes glimmer { 50% { opacity:.45 } }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#072c3a"/><stop offset="1" stop-color="#168276"/>
+    </linearGradient>
+    <radialGradient id="glow"><stop stop-color="#ffcf55" stop-opacity=".6"/><stop offset="1" stop-color="#ffe191" stop-opacity="0"/></radialGradient>
+    <clipPath id="edge"><rect width="880" height="156" rx="18"/></clipPath>
+    <g id="pine" stroke-linejoin="round" stroke-width="3">
+      <path d="M0 0L-17 32H-10L-25 55H-15L-33 84Q0 93 33 84L15 55H25L10 32H17Z" fill="#085347" stroke="#073e3d"/>
+      <path d="M0 0L-14 26Q-9 30 0 22Q7 28 14 26ZM-12 36L-21 51Q-14 56 0 47Q12 55 21 51L12 36Q0 45-12 36ZM-17 61L-29 79Q-15 84 0 76Q12 83 29 79L17 61Q0 72-17 61Z" fill="#f0fff6" stroke="#d0e9ef"/>
+      <g fill="#ffcd55" stroke="none"><circle cx="-5" cy="33" r="2.7"/><circle cx="10" cy="58" r="3"/><circle cx="-15" cy="71" r="2"/></g>
+      <circle cx="-8" cy="57" r="4" fill="#ef4242" stroke="none"/>
+    </g>
+    <path id="spark" d="M0-8L2-2L8 0L2 2L0 8L-2 2L-8 0L-2-2Z" fill="#ffe990"/>
+    <g id="cabin" stroke-width="3" stroke="#532d30" stroke-linejoin="round">
+      <path fill="#bf693f" d="M-26 0V-37L0-58L26-37V0Z"/>
+      <path fill="#bf3e37" d="M12-48V-65H21V-41Z"/>
+      <path fill="#f4fcff" d="M-34-37L-4-65Q0-69 5-65L34-37Q35-31 27-32L0-54L-28-31Q-35-29-34-37Z"/>
+      <circle cy="-26" r="36" fill="url(#glow)" stroke="none"/>
+      <path fill="#ffe785" d="M-9-33H9V-13H-9Z"/><path d="M0-33V-13M-9-23H9" stroke-width="2"/>
+    </g>
+    <pattern id="flakes" width="239" height="156" patternUnits="userSpaceOnUse" fill="#e2fff9">
+      <circle cx="27" cy="31" r="2"/><circle cx="71" cy="85" r="1.4"/><circle cx="94" cy="6" r="1.2"/>
+      <circle cx="124" cy="70" r="2.4"/><circle cx="179" cy="24" r="1.6"/><circle cx="228" cy="88" r="2"/>
+      <circle cx="46" cy="124" r="1.5"/><circle cx="163" cy="132" r="2.1"/><circle cx="205" cy="105" r="1.1"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="880" height="156" fill="url(#sky)"/>
+    <g class="shine">
+      <use xlink:href="#spark" x="153" y="20"/><use xlink:href="#spark" x="309" y="42"/>
+      <use xlink:href="#spark" x="569" y="23"/><use xlink:href="#spark" x="777" y="39"/>
+    </g>
+    <path fill="#57969c" d="M0 98L171 44L247 88L375 55L486 94L585 60L700 85L797 52L880 75V138H0Z"/>
+    <path fill="#287576" d="M0 57L143 85L232 43L369 97L433 78L530 95L675 41L825 97L880 49V128H0Z"/>
+    <rect class="snow slow" x="-42" y="-156" width="940" height="312" fill="url(#flakes)" opacity=".64"/>
+    <use xlink:href="#pine" transform="translate(22 45) scale(.88)"/>
+    <use xlink:href="#pine" transform="translate(81 12) scale(1.22)"/>
+    <use xlink:href="#cabin" transform="translate(159 118) scale(1.04)"/>
+    <use xlink:href="#pine" transform="translate(208 55) scale(.71)"/>
+    <use xlink:href="#pine" transform="translate(259 73) scale(.46)"/>
+    <use xlink:href="#pine" transform="translate(624 67) scale(.54)"/>
+    <use xlink:href="#pine" transform="translate(662 49) scale(.74)"/>
+    <use xlink:href="#cabin" transform="translate(732 115) scale(1.28)"/>
+    <use xlink:href="#pine" transform="translate(806 45) scale(.87)"/>
+    <use xlink:href="#pine" transform="translate(866 9) scale(1.24)"/>
+    <path fill="#d4edfa" d="M0 101Q122 91 239 110T498 112T880 98V156H0Z"/>
+    <path fill="#fffcf1" d="M0 117Q140 130 322 119T602 119T880 112V156H0Z"/>
+    <rect class="snow" x="-30" y="-156" width="926" height="312" fill="url(#flakes)"/>
+    <g id="race" transform="translate(385 0)">
+      <ellipse cx="0" cy="134" rx="36" ry="5" fill="#bddee2"/>
+      <g transform="translate(0 101)">
+        <g id="chick" fill="#fff8e6" stroke="#351f23" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+          <path fill="#ffae33" d="M-16 14L-31 23L-18 27L-8 16M8 15L16 32L29 26L14 13"/>
+          <path d="M-28-1Q-48-14-39 4L-43 7Q-37 17-23 13"/>
+          <path d="M-30-4Q-26-36 5-35Q36-30 33 5C31 33-37 31-30-4Z"/>
+          <path d="M-24 3Q3 22 29 9L25 16Q5 27-26 13L-37 22L-42 12Z" fill="#ed3640"/>
+          <path d="M-27-19Q-28-35-35-28Q-30-56-7-51Q11-49 23-27Z" fill="#e6373a"/>
+          <circle cx="-36" cy="-28" r="8"/>
+          <path d="M-26-27Q-24-37-15-35Q-8-41 0-36Q6-40 12-35Q23-36 27-28Q29-17 19-22Q9-20 4-25Q-2-21-9-24Q-26-14-26-27Z"/>
+          <g stroke-width="2.5" fill="white"><circle cx="-3" cy="-10" r="11.5"/><circle cx="22" cy="-10" r="11"/></g>
+          <g fill="#301a16" stroke="none"><circle cx="0" cy="-10" r="6.5"/><circle cx="25" cy="-10" r="6.5"/></g>
+          <g stroke="none"><circle cx="2" cy="-13" r="2"/><circle cx="27" cy="-13" r="2"/><ellipse cx="-15" cy="2" rx="6" ry="3" fill="#ff9988"/></g>
+          <path d="M4 3Q11-7 19 3Q12 14 4 3Z" fill="#ffb42a" stroke-width="2.4"/>
+          <path d="M-15 8Q-27-2-34 4Q-39 9-31 11Q-32 17-25 15Q-21 20-14 14"/>
+        </g>
+      </g>
+      <g transform="translate(102 73)">
+        <g id="prize">
+          <circle r="39" fill="url(#glow)"/>
+          <path fill="#ffdb48" stroke="#ab5922" stroke-linejoin="round" stroke-width="3" d="M0-20L6-7L21-5L10 5L13 19L0 12L-13 19L-10 5L-21-5L-6-7Z"/>
+          <path stroke="#fff7c7" d="M-10-3L-4-4L-1-10" fill="none" stroke-linecap="round" stroke-width="3"/>
+          <use xlink:href="#spark" x="-33" y="9"/><use xlink:href="#spark" x="24" y="-20"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
