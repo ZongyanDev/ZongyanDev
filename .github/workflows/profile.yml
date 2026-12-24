@@ -1,7 +1,9 @@
 name: Sync public profile
 on:
   schedule:
+    # Asia/Taipei 06:23 refreshes the whole profile. Other shifts only change the story.
     - cron: '23 22 * * *'
+    - cron: '23 4,9,13 * * *'
   workflow_dispatch:
 
 permissions:
@@ -24,7 +26,11 @@ jobs:
         with:
           node-version: '24'
       - run: node --test scripts/*.test.mjs
+      - name: Change the chick's shift
+        if: github.event.schedule == '23 4,9,13 * * *'
+        run: node scripts/clock.mjs
       - name: Refresh public data
+        if: github.event.schedule != '23 4,9,13 * * *'
         env:
           GH_TOKEN: ${{ github.token }}
         run: node scripts/sync.mjs

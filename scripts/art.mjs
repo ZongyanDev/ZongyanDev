@@ -64,7 +64,30 @@ const bird = `<g stroke="#321e29" stroke-width="2" stroke-linejoin="round">
 <path d="M-7 2Q-22-6-17 6Q-10 11-7 7" fill="#fff9eb"/>
 </g>`
 
-// Follow the public calendar in chronological order. Each visit consumes one lit day.
+// Only the public activity calendar affects growth, never visitor clicks.
+const stages = [
+  [0,'雪地新手',''],
+  [3,'紅圍巾信差','<path d="M-9 9Q0 15 12 8" stroke="#ff494c" fill="none" stroke-width="4"/>'],
+  [7,'金鈴嚮導','<circle cx="6" cy="12" r="3.3" fill="#ffe662" stroke-width="1"/>'],
+  [14,'星光守護者','<path d="M-6-19L-4-14L1-14L-3-11L-2-6L-6-9L-10-6L-9-11L-13-14L-8-14Z" fill="#ffce35" stroke-width="1"/>'],
+  [30,'極光領航員','<path d="M-13-17l-2-9 6 4 4-6 4 6 6-4-2 9Z" fill="#ffdc42" stroke-width="1.5"/>']
+]
+export function forestSummary(active) {
+  const current = stages.findLast(([n])=>n<=active)
+  const next = stages.find(([n])=>n>active)
+  const progress = next ? '再有 **'+(next[0]-active)+' 天**貢獻就能升為「'+next[1]+'」。' : '已集齊所有冬季裝備！'
+  return '過去一年有 **'+active+' 天**留下貢獻，每天長出一棵樹。小雞會沿著日曆，收集樹下的禮物。\n\n🐥 **'+current[1]+'**　'+progress
+}
+
+const evergreens = ['#38a675','#49c88d','#73e7a5','#a2ffa6'].map((fill,i)=>`
+<g id="fir${i+1}">
+  <path d="M0-7L-5 0H-3L-7 5H7L3 0H5Z" fill="${fill}"/>
+${i>=1?'<path fill="#f0fff7" d="M0-7L-3-3L0-4L3-3Z"/>':''}
+${i>=2?'<circle cx="-3" cy="2" r="1.3" fill="#ff3939"/><circle cx="3" cy="1" r="1.3" fill="#f96"/>':''}
+${i>=3?'<path fill="#ffdf59" d="M0-8L2-6L0-4L-2-6Z"/>':''}
+</g>`).join('')
+
+// Follow the public calendar in chronological order. Each tree keeps its lights after pickup.
 export function garden(days, still=false) {
   const first = new Date(days[0].date).getUTCDay()
   const cols=Math.ceil((days.length+first)/7)
@@ -89,8 +112,12 @@ export function garden(days, still=false) {
 #snack${i}{animation:snack${i} ${seconds}s linear infinite}
 @keyframes snack${i}{0%,${pct(p)}%{opacity:1}${round(pct(p)+.2)}%,87%{opacity:0}96%,100%{opacity:1}}`).join('')
   const tiles = points.map(p=>`<rect x="${p.x-6}" y="${p.y-6}" width="12" height="12" rx="3"/>`).join('')
-  const palette = ['','#22795e','#30b979','#56e482','#a0ff8b']
-  const treats = lit.map((p,i)=>`<rect id="snack${i}" x="${p.x-6}" y="${p.y-6}" width="12" height="12" rx="3" fill="${palette[p.level]}"/>`).join('')
+  const gear=stages.filter(([n])=>lit.length>=n).map(s=>s[2]).join('')
+  const treats = lit.map((p,i)=>`<g transform="translate(${p.x} ${p.y})">
+    <use href="#fir${p.level}"/>
+    <g id="snack${i}"><rect x="-3.5" y="2" width="7" height="5" rx="1" fill="#f64550"/>
+      <path d="M0 2V7M-3.5 4H3.5" stroke="#ffe589" stroke-width="1.4"/></g>
+  </g>`).join('')
   const animation=still ? '' : `<style>
 #runner{animation:run ${seconds}s linear infinite}
 #bird{animation:hop .38s ease-in-out infinite}
@@ -100,9 +127,11 @@ ${keyframes}
 </style>`
   return svg(880,164,'Little chick • '+lit.length+' active days',`${animation}
 <rect width="880" height="164" rx="16" fill="#0b3839"/>
+<defs>${evergreens}</defs>
+<g fill="#fff4bf">${Array.from({length:35},(_,i)=>`<circle cx="${20+i*24}" cy="${8+i*7%13}" r="${1+i%3/2}"/>`).join('')}</g>
 <path d="M0 142Q66 156 158 148T334 150T569 147T880 143V148Q880 164 864 164H16Q0 164 0 148Z" fill="#d7f2ef"/>
 <path d="M1 153Q125 164 227 153T493 155T879 151Q877 164 864 164H16Q3 164 1 153Z" fill="#fff9eb"/>
 <g fill="#245251">${tiles}</g>
 ${treats}
-<g id="runner" transform="translate(26 82)"><g id="bird">${bird}</g></g>`)
+<g id="runner" transform="translate(26 82)"><g id="bird">${bird}<g stroke="#412333" stroke-linejoin="round">${gear}</g></g></g>`)
 }

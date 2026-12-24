@@ -1,6 +1,7 @@
 import { writeFile, readFile } from 'node:fs/promises'
 import { user, site, articles, awards, languages, parseDays, publicCode, updateBlock } from './data.mjs'
-import { chart, garden, trophy } from './art.mjs'
+import { refreshAdventure } from './advent.mjs'
+import { chart, garden, trophy, forestSummary } from './art.mjs'
 
 const github='https://github.com/'
 const api='https://api.github.com/'
@@ -59,11 +60,11 @@ const content=[
   '## 最新筆記',
   articles(feed),
   '[所有筆記 →]('+site+'/blog/)',
-  '## 小雞的貢獻花園',
-  '過去一年有 **'+active+' 天**留下貢獻紀錄。小雞會沿著日曆，依序吃掉亮起來的綠格。',
+  '## 小雞的聖誕森林',
+  forestSummary(active),
   `<picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/garden-still.svg">
-  <img src="assets/garden.svg" width="100%" alt="依 GitHub 公開貢獻日曆製作的小雞動畫">
+  <img src="assets/garden.svg" width="100%" alt="小雞在公開貢獻日曆上收集樹下的禮物">
 </picture>`,
   '## 程式語言',
   `<picture>
@@ -74,7 +75,7 @@ const content=[
   '## GitHub 成就',
   links.join('　')
 ].join('\n\n')
-const readme=updateBlock(raw.replaceAll('\r\n','\n'),content)
+const readme=refreshAdventure(updateBlock(raw.replaceAll('\r\n','\n'),content))
 await Promise.all(Object.entries(files).map(([file,body])=>writeFile('assets/'+file,body)))
 await writeFile('README.md',readme)
 console.log({posts:feed.length, days:days.length, active, badges, names})
