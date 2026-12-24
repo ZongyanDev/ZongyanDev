@@ -34,7 +34,10 @@ test('three boxes rotate once per day and exactly one sound sequence hatches the
     assert.equal(options.length,3)
     assert.deepEqual(options.filter(m=>m[2].includes('隱藏結局')).map(m=>m[1]),[code])
     assert.equal(refreshAdventure(md,date(d,18)).match(/<kbd>.<\/kbd>/g).join(''),md.match(/<kbd>.<\/kbd>/g).join(''))
-    assert.equal((md.match(/<details>/g)||[]).length,(md.match(/<\/details>/g)||[]).length)
+    const panels=md.match(/<details\b[^>]*>/g) ?? []
+    assert.equal(panels.length,(md.match(/<\/details>/g)||[]).length)
+    assert.equal(panels.length,shift(date(d)).christmas ? 12 : 11)
+    assert.ok(panels.every(tag=>tag==='<details open>'), 'all story panels should open by default')
     for (const [,src] of md.matchAll(/(?:src|srcset)="(assets\/advent\/[^"]+)"/g)) assert.ok(existsSync(src),src)
   }
   assert.equal(positions.size,3)

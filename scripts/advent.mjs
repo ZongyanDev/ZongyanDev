@@ -38,8 +38,8 @@ export function shift(now) {
 function gift([color,label], reward, variant) {
   const {id,title,alt,sound,lines}=reward
   return `<td align="center" valign="top" width="33%">
-<details>
-<summary><b>拆${label}盒</b><br><picture><img src="assets/advent/${color}.webp" width="100%" alt="${label}色禮物盒"></picture></summary>
+<details open>
+<summary><b>${label}禮盒</b><br><picture><img src="assets/advent/${color}.webp" width="100%" alt="${label}色禮物盒"></picture></summary>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/${id}.webp"><img src="assets/advent/${id}.svg" width="100%" alt="${alt}"></picture><br>
 <b>${title}</b><br>${lines[variant]}<br><kbd>${sound}</kbd>
 </details>
@@ -53,7 +53,7 @@ const secret = `<p><b>隱藏結局・原來你就是我的聖誕禮物</b></p>
 <p>小雞把紅圍巾繞到牠的脖子上，輕輕拉近了一點。<br>「我房間也有一盞小夜燈。要不要一起回家？」</p>
 <p>那天晚上，星星回到了樹頂。小雞像往常一樣，對著天花板說了聲「晚安」。<br>這一回，枕頭旁邊也傳來一聲輕輕的「晚安」。</p>`
 
-const christmasEnding = `<details>
+const christmasEnding = `<details open>
 <summary>⭐ 把聖誕星輕輕貼在蛋殼上</summary>
 <p><b>聖誕節限定・一整片星空</b></p>
 <p>「可以許個願嗎？」一對小鹿角從蛋殼裡冒了出來。<br>「我希望，今晚每個走夜路的人，都有一顆星星陪他回家。」</p>
@@ -65,11 +65,11 @@ const christmasEnding = `<details>
 function puzzle(code) {
   const guesses = ['咚啾叮','叮咚啾','啾叮咚']
   if (!guesses.includes(code)) throw Error('Unknown sound combination')
-  const choices = guesses.map(guess=>`<details>
+  const choices = guesses.map(guess=>`<details open>
 <summary>唱「${guess}」</summary>
 ${guess===code?secret:'<p>蛋跟著搖了兩下，裡面傳來一聲小小的「咦？」小雞湊到你耳邊說：「先聽紅盒，再聽綠盒，最後是金盒喔。」</p>'}
 </details>`).join('\n')
-  return `<details>
+  return `<details open>
 <summary>🎶 把三個盒子的聲音唱給牠聽</summary>
 <p>照著紅、綠、金的順序，輕輕哼一遍。蛋裡的朋友會接著唱嗎？</p>
 ${choices}
@@ -87,7 +87,7 @@ export function adventure(now) {
 
 平安夜，雪花輕輕落在小雞的紅圍巾上。牠抬頭一看，「咦？樹頂的星星呢？」
 
-樹下多了三份禮物，還有一串小腳印。**挑一盒拆開**，跟著腳印去找[雪地裡的蛋](#雪地裡的蛋)吧！
+樹下多了三份禮物，還有一串小腳印。**挑一份禮物帶著**，跟著腳印去找[雪地裡的蛋](#雪地裡的蛋)吧！
 
 <table>
 <tr>
@@ -95,7 +95,7 @@ ${cards.join('\n')}
 </tr>
 </table>
 
-<sub>三盒都能拆，禮物每天會偷偷換位置。記住紅、綠、金三盒的聲音，就能找到隱藏結局。</sub>${christmas?'\n\n⭐ **12 月 25 日限定**　帶上聖誕星，試著把它貼在蛋殼上。':''}`
+<sub>禮物每天會偷偷換位置。照紅、綠、金的順序哼一遍，聽聽哪一段藏著小雞的祕密。</sub>${christmas?'\n\n⭐ **12 月 25 日限定**　帶上聖誕星，試著把它貼在蛋殼上。':''}`
 }
 
 // Keep the introduction, posts, skill table and other manual edits intact.
