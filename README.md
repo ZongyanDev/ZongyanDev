@@ -20,7 +20,7 @@
 
 ## 🎄 小雞與消失的聖誕星
 
-<img src="assets/advent/hatch.webp" width="58" align="middle" alt="">　聖誕快樂！送你一顆聖誕星。
+<img src="assets/advent/sleep.webp" width="58" align="middle" alt="">　小雞抱著禮物，睡得正香。
 
 平安夜，雪花輕輕落在小雞的紅圍巾上。牠抬頭一看，「咦？樹頂的星星呢？」
 
@@ -31,30 +31,28 @@
 <td align="center" valign="top" width="33%">
 <details open>
 <summary><b>紅禮盒</b><br><picture><img src="assets/advent/red.webp" width="100%" alt="紅色禮物盒"></picture></summary>
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/bug.webp"><img src="assets/advent/bug.svg" width="100%" alt="迷路的小瓢蟲停在小雞的翅膀上"></picture><br>
-<b>小瓢蟲</b><br>小瓢蟲探出頭。「我看見星星掉進森林了！」<br><kbd>咚</kbd>
-</details>
-</td>
-<td align="center" valign="top" width="33%">
-<details open>
-<summary><b>綠禮盒</b><br><picture><img src="assets/advent/green.webp" width="100%" alt="綠色禮物盒"></picture></summary>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/crown.webp"><img src="assets/advent/crown.svg" width="100%" alt="戴著金皇冠的小雞披上紅斗篷"></picture><br>
 <b>金皇冠</b><br>皇冠滑下來遮住了眼睛。「嘿嘿，牽我一下好嗎？」<br><kbd>啾</kbd>
 </details>
 </td>
 <td align="center" valign="top" width="33%">
 <details open>
-<summary><b>金禮盒</b><br><picture><img src="assets/advent/gold.webp" width="100%" alt="金色禮物盒"></picture></summary>
+<summary><b>綠禮盒</b><br><picture><img src="assets/advent/green.webp" width="100%" alt="綠色禮物盒"></picture></summary>
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/cocoa.webp"><img src="assets/advent/cocoa.svg" width="100%" alt="小雞捧著加了棉花糖的熱可可"></picture><br>
 <b>熱可可</b><br>「多放了兩顆棉花糖，想跟你一起喝呀！」<br><kbd>叮</kbd>
+</details>
+</td>
+<td align="center" valign="top" width="33%">
+<details open>
+<summary><b>金禮盒</b><br><picture><img src="assets/advent/gold.webp" width="100%" alt="金色禮物盒"></picture></summary>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/bug.webp"><img src="assets/advent/bug.svg" width="100%" alt="迷路的小瓢蟲停在小雞的翅膀上"></picture><br>
+<b>小瓢蟲</b><br>小瓢蟲探出頭。「我看見星星掉進森林了！」<br><kbd>咚</kbd>
 </details>
 </td>
 </tr>
 </table>
 
 <sub>禮物每天會偷偷換位置。照紅、綠、金的順序哼一遍，聽聽哪一段藏著小雞的祕密。</sub>
-
-⭐ **12 月 25 日限定**　帶上聖誕星，試著把它貼在蛋殼上。
 
 <!-- gifts:end -->
 
@@ -100,12 +98,7 @@
 <p>照著紅、綠、金的順序，輕輕哼一遍。蛋裡的朋友會接著唱嗎？</p>
 <details open>
 <summary>唱「咚啾叮」</summary>
-<p><b>隱藏結局・原來你就是我的聖誕禮物</b></p>
-<p>最後一個音剛落下，蛋裡就傳來小小的和聲。<br>喀啦！一隻長著小鹿角的小雞探出頭，懷裡抱著那顆消失的聖誕星。</p>
-<p>「對不起……蛋裡好黑，我借它當了一下小夜燈。」</p>
-<p align="center"><img src="assets/advent/ending-scarf.webp" width="540" alt="小雞把紅圍巾分給剛破殼的鹿角小雞，兩隻小翅膀一起捧著聖誕星"></p>
-<p>小雞把紅圍巾繞到牠的脖子上，輕輕拉近了一點。<br>「我房間也有一盞小夜燈。要不要一起回家？」</p>
-<p>那天晚上，星星回到了樹頂。小雞像往常一樣，對著天花板說了聲「晚安」。<br>這一回，枕頭旁邊也傳來一聲輕輕的「晚安」。</p>
+<p>蛋跟著搖了兩下，裡面傳來一聲小小的「咦？」小雞湊到你耳邊說：「先聽紅盒，再聽綠盒，最後是金盒喔。」</p>
 </details>
 <details open>
 <summary>唱「叮咚啾」</summary>
@@ -113,16 +106,13 @@
 </details>
 <details open>
 <summary>唱「啾叮咚」</summary>
-<p>蛋跟著搖了兩下，裡面傳來一聲小小的「咦？」小雞湊到你耳邊說：「先聽紅盒，再聽綠盒，最後是金盒喔。」</p>
+<p><b>隱藏結局・原來你就是我的聖誕禮物</b></p>
+<p>最後一個音剛落下，蛋裡就傳來小小的和聲。<br>喀啦！一隻長著小鹿角的小雞探出頭，懷裡抱著那顆消失的聖誕星。</p>
+<p>「對不起……蛋裡好黑，我借它當了一下小夜燈。」</p>
+<p align="center"><img src="assets/advent/ending-scarf.webp" width="540" alt="小雞把紅圍巾分給剛破殼的鹿角小雞，兩隻小翅膀一起捧著聖誕星"></p>
+<p>小雞把紅圍巾繞到牠的脖子上，輕輕拉近了一點。<br>「我房間也有一盞小夜燈。要不要一起回家？」</p>
+<p>那天晚上，星星回到了樹頂。小雞像往常一樣，對著天花板說了聲「晚安」。<br>這一回，枕頭旁邊也傳來一聲輕輕的「晚安」。</p>
 </details>
-</details>
-<details open>
-<summary>⭐ 把聖誕星輕輕貼在蛋殼上</summary>
-<p><b>聖誕節限定・一整片星空</b></p>
-<p>「可以許個願嗎？」一對小鹿角從蛋殼裡冒了出來。<br>「我希望，今晚每個走夜路的人，都有一顆星星陪他回家。」</p>
-<p align="center"><img src="assets/advent/ending-stars.webp" width="540" alt="兩隻小雞仰望從蛋殼裡飛出的金色星河，山下的小村莊亮著燈"></p>
-<p>噗！一顆、兩顆、三顆……星星從蛋殼裡飛出來，繞過樹梢，灑滿了整片天空。</p>
-<p>小雞拉拉你的袖子。「看，那顆一直跟著你走的，就是你的喔！」</p>
 </details>
 
 <!-- song:end -->
