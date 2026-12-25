@@ -151,9 +151,9 @@
 
 ## 小雞的聖誕森林
 
-過去一年有 **3 天**留下貢獻，每天長出一棵樹。小雞會沿著日曆，收集樹下的禮物。
+過去一年有 **4 天**留下貢獻，每天長出一棵樹。小雞會沿著日曆，收集樹下的禮物。
 
-🐥 **紅圍巾信差**　再有 **4 天**貢獻就能升為「金鈴嚮導」。
+🐥 **紅圍巾信差**　再有 **3 天**貢獻就能升為「金鈴嚮導」。
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="assets/garden-still.svg">
@@ -164,7 +164,7 @@
 
 <picture>
   <source media="(max-width: 640px)" srcset="assets/languages-compact.svg">
-  <img src="assets/languages.svg" width="100%" alt="按檔案位元組統計的語言占比，JavaScript 52.5%、CSS 26.3%、C# 9.7%、HTML 9.3%、PowerShell 2.2%">
+  <img src="assets/languages.svg" width="100%" alt="按檔案位元組統計的語言占比，JavaScript 47.5%、CSS 28.9%、HTML 13.0%、C# 8.6%、PowerShell 2.0%">
 </picture>
 
 依公開專案的程式碼位元組計算，排除個人首頁、Fork 和已封存的專案。
