@@ -20,7 +20,7 @@
 
 ## 🎄 小雞與消失的聖誕星
 
-<img src="assets/advent/sleep.webp" width="58" align="middle" alt="">　小雞抱著禮物，睡得正香。
+<img src="assets/advent/am.webp" width="58" align="middle" alt="">　早安！先捧著杯子暖暖手。
 
 平安夜，雪花輕輕落在小雞的紅圍巾上。牠抬頭一看，「咦？樹頂的星星呢？」
 
