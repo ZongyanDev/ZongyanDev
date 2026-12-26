@@ -20,7 +20,7 @@
 
 ## 🎄 小雞與消失的聖誕星
 
-<img src="assets/advent/dusk.webp" width="58" align="middle" alt="">　小雞點亮了第一盞小燈。
+<img src="assets/advent/sleep.webp" width="58" align="middle" alt="">　小雞抱著禮物，睡得正香。
 
 平安夜，雪花輕輕落在小雞的紅圍巾上。牠抬頭一看，「咦？樹頂的星星呢？」
 
@@ -31,22 +31,22 @@
 <td align="center" valign="top" width="33%">
 <details open>
 <summary><b>紅禮盒</b><br><picture><img src="assets/advent/red.webp" width="100%" alt="紅色禮物盒"></picture></summary>
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/crown.webp"><img src="assets/advent/crown.svg" width="100%" alt="戴著金皇冠的小雞披上紅斗篷"></picture><br>
-<b>金皇冠</b><br>皇冠滑下來遮住了眼睛。「嘿嘿，牽我一下好嗎？」<br><kbd>啾</kbd>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/cocoa.webp"><img src="assets/advent/cocoa.svg" width="100%" alt="小雞捧著加了棉花糖的熱可可"></picture><br>
+<b>熱可可</b><br>小雞舔了舔杯裡的星星。「咦，是棉花糖！」<br><kbd>叮</kbd>
 </details>
 </td>
 <td align="center" valign="top" width="33%">
 <details open>
 <summary><b>綠禮盒</b><br><picture><img src="assets/advent/green.webp" width="100%" alt="綠色禮物盒"></picture></summary>
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/cocoa.webp"><img src="assets/advent/cocoa.svg" width="100%" alt="小雞捧著加了棉花糖的熱可可"></picture><br>
-<b>熱可可</b><br>「多放了兩顆棉花糖，想跟你一起喝呀！」<br><kbd>叮</kbd>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/bug.webp"><img src="assets/advent/bug.svg" width="100%" alt="迷路的小瓢蟲停在小雞的翅膀上"></picture><br>
+<b>小瓢蟲</b><br>「我迷路了，可以搭個便車嗎？」小雞伸出了翅膀。<br><kbd>咚</kbd>
 </details>
 </td>
 <td align="center" valign="top" width="33%">
 <details open>
 <summary><b>金禮盒</b><br><picture><img src="assets/advent/gold.webp" width="100%" alt="金色禮物盒"></picture></summary>
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/bug.webp"><img src="assets/advent/bug.svg" width="100%" alt="迷路的小瓢蟲停在小雞的翅膀上"></picture><br>
-<b>小瓢蟲</b><br>小瓢蟲探出頭。「我看見星星掉進森林了！」<br><kbd>咚</kbd>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/advent/crown.webp"><img src="assets/advent/crown.svg" width="100%" alt="戴著金皇冠的小雞披上紅斗篷"></picture><br>
+<b>金皇冠</b><br>小雞一歪頭，皇冠也歪了。雪堆裡有誰在偷笑。<br><kbd>啾</kbd>
 </details>
 </td>
 </tr>
@@ -102,16 +102,16 @@
 </details>
 <details open>
 <summary>唱「叮咚啾」</summary>
-<p>蛋跟著搖了兩下，裡面傳來一聲小小的「咦？」小雞湊到你耳邊說：「先聽紅盒，再聽綠盒，最後是金盒喔。」</p>
-</details>
-<details open>
-<summary>唱「啾叮咚」</summary>
 <p><b>隱藏結局・原來你就是我的聖誕禮物</b></p>
 <p>最後一個音剛落下，蛋裡就傳來小小的和聲。<br>喀啦！一隻長著小鹿角的小雞探出頭，懷裡抱著那顆消失的聖誕星。</p>
 <p>「對不起……蛋裡好黑，我借它當了一下小夜燈。」</p>
 <p align="center"><img src="assets/advent/ending-scarf.webp" width="540" alt="小雞把紅圍巾分給剛破殼的鹿角小雞，兩隻小翅膀一起捧著聖誕星"></p>
 <p>小雞把紅圍巾繞到牠的脖子上，輕輕拉近了一點。<br>「我房間也有一盞小夜燈。要不要一起回家？」</p>
 <p>那天晚上，星星回到了樹頂。小雞像往常一樣，對著天花板說了聲「晚安」。<br>這一回，枕頭旁邊也傳來一聲輕輕的「晚安」。</p>
+</details>
+<details open>
+<summary>唱「啾叮咚」</summary>
+<p>蛋跟著搖了兩下，裡面傳來一聲小小的「咦？」小雞湊到你耳邊說：「先聽紅盒，再聽綠盒，最後是金盒喔。」</p>
 </details>
 </details>
 
