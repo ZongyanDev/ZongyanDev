@@ -20,7 +20,7 @@
 
 ## 🎄 小雞與消失的聖誕星
 
-<img src="assets/advent/am.webp" width="58" align="middle" alt="">　早安！先捧著杯子暖暖手。
+<img src="assets/advent/dusk.webp" width="58" align="middle" alt="">　小雞點亮了第一盞小燈。
 
 平安夜，雪花輕輕落在小雞的紅圍巾上。牠抬頭一看，「咦？樹頂的星星呢？」
 
